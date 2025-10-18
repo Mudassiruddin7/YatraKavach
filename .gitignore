@@ -1,0 +1,333 @@
+# ==========================================
+# SmartYatra - Comprehensive .gitignore
+# ==========================================
+# Tourist Safety & Monitoring System
+# Version: 1.0.0
+# Last Updated: 2025
+# ==========================================
+
+# ==========================================
+# LOGS & DEBUGGING
+# ==========================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+debug.log
+error.log
+combined.log
+application.log
+server.log
+
+# ==========================================
+# DEPENDENCIES & NODE MODULES
+# ==========================================
+node_modules/
+jspm_packages/
+web_modules/
+.pnp/
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+bower_components/
+vendor/
+
+# ==========================================
+# BUILD OUTPUTS & DISTRIBUTION
+# ==========================================
+dist/
+dist-ssr/
+build/
+out/
+.output/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+stats.html
+bundle-stats.json
+
+# ==========================================
+# TESTING & COVERAGE
+# ==========================================
+coverage/
+*.coverage
+.nyc_output/
+.jest-cache/
+.cypress/
+test-results/
+playwright-report/
+e2e-results/
+__snapshots__/
+junit.xml
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+!.env.sample
+secrets.json
+config.local.json
+*.key
+*.pem
+*.cert
+*.crt
+credentials.json
+serviceAccount.json
+
+# ==========================================
+# LOCAL DEVELOPMENT
+# ==========================================
+*.local
+.eslintcache
+.stylelintcache
+.prettiercache
+.tsbuildinfo
+.turbo
+.vercel
+.netlify
+
+# ==========================================
+# EDITOR & IDE FILES
+# ==========================================
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# IntelliJ IDEA / WebStorm / PHPStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+.*.swp
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Eclipse
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+.metadata
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+
+# ==========================================
+# TYPESCRIPT
+# ==========================================
+*.tsbuildinfo
+next-env.d.ts
+tsconfig.tsbuildinfo
+*.d.ts.map
+
+# ==========================================
+# VITE SPECIFIC
+# ==========================================
+.vite/
+vite.config.*.timestamp-*
+
+# ==========================================
+# REACT & FRONTEND
+# ==========================================
+.react-router/
+storybook-static/
+.storybook-out/
+
+# ==========================================
+# CACHE & TEMPORARY FILES
+# ==========================================
+.cache/
+.temp/
+.tmp/
+.history/
+tmp/
+temp/
+*.tmp
+*.temp
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==========================================
+# DATABASE & DATA
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+data/
+*.dump
+*.backup
+
+# ==========================================
+# FIREBASE
+# ==========================================
+.firebase/
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+database-debug.log
+pubsub-debug.log
+storage.rules
+
+# ==========================================
+# BUILD SYSTEM & TOOLS
+# ==========================================
+.bolt/data/
+.turbo/
+.docusaurus/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+
+# ==========================================
+# OS GENERATED FILES
+# ==========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==========================================
+# PACKAGE MANAGERS
+# ==========================================
+.npm/
+.yarn-integrity
+yarn-error.log
+.pnpm-debug.log
+.npmrc
+.yarnrc
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==========================================
+# DOCKER
+# ==========================================
+*.dockerignore
+docker-compose.override.yml
+
+# ==========================================
+# MISCELLANEOUS
+# ==========================================
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.bak
+*.orig
+*.rej
+*.patch
+*.diff
+
+# ==========================================
+# MEDIA & ASSETS (if needed)
+# ==========================================
+# Uncomment if you don't want to track large media files
+# *.mp4
+# *.mov
+# *.avi
+# *.mp3
+# *.wav
+# *.psd
+# *.ai
+# *.sketch
+
+# ==========================================
+# DOCUMENTATION BUILD
+# ==========================================
+_book/
+.grunt/
+.lock-wscript
+
+# ==========================================
+# SECURITY & AUDIT
+# ==========================================
+.scannerwork/
+.sonar/
+security-report.json
+audit-report.json
+
+# ==========================================
+# END OF .gitignore
+# ==========================================
